@@ -48,7 +48,7 @@ If you'd like to contribute to the project or documentation:
 
 1. Check the [Setup Guide](Setup-Guide) for development environment
 2. Review the [Testing Guide](Testing-Guide) for quality standards
-3. Follow the [CI/CD Pipeline](CI-CD-Pipeline) for deployment practices
+3. Follow the [CI/CD Pipeline](CI/CD-Pipeline) for deployment practices
 
 ## 📞 Support
 
