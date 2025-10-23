@@ -12,6 +12,7 @@ This directory contains prepared Wiki pages for the DJ Shorts Analyzer project.
 - **CI-CD-Pipeline.md** - Development workflow documentation
 - **Testing-Guide.md** - Test suite information
 - **Epic-Reports.md** - Development progress reports
+- **Changelog.md** - Version history and release notes
 
 ## 🚀 How to Upload to GitHub Wiki
 
@@ -31,6 +32,7 @@ This directory contains prepared Wiki pages for the DJ Shorts Analyzer project.
    6. CI-CD-Pipeline.md
    7. Testing-Guide.md
    8. Epic-Reports.md
+   9. Changelog.md
    ```
 
 3. **For Each Page**:
@@ -78,6 +80,9 @@ Test suite information including unit tests, integration tests, and performance 
 ### Epic-Reports.md
 Development progress reports and epic completion status.
 
+### Changelog.md
+Version history and release notes for all project versions.
+
 ## 🔗 Links
 
 - **GitHub Wiki**: https://github.com/dj-shorts/analyzer/wiki
@@ -109,4 +114,4 @@ Once uploaded, the GitHub Wiki will provide:
 
 **Status**: Ready for upload ✅  
 **Generated**: October 24, 2025  
-**Total Pages**: 8
+**Total Pages**: 9

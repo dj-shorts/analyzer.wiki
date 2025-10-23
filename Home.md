@@ -16,6 +16,7 @@ Welcome to the DJ Shorts Analyzer documentation wiki! This wiki contains compreh
 
 ### 🔧 Development
 - **[Epic Reports](Epic-Reports)** - Development progress and completion reports
+- **[Changelog](Changelog)** - Version history and release notes
 
 ## 🎯 Quick Links
 
