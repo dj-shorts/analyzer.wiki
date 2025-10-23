@@ -225,28 +225,6 @@ uv run pytest -n auto
 - **H2**: CI/CD pipeline ✅
 - **H3**: Production deployment ✅
 
-## 🧪 TestSprite Integration
-
-### Advanced Testing with TestSprite
-
-```bash
-# Enable TestSprite
-export TESTSPRITE_ENABLED=true
-
-# Run tests with TestSprite
-uv run pytest -v
-
-# View results in TestSprite dashboard
-open https://app.testsprite.com/dj-shorts/analyzer
-```
-
-### TestSprite Features
-
-- **Test Reporting**: Comprehensive test results
-- **Performance Tracking**: Benchmark comparisons
-- **Regression Detection**: Automatic failure detection
-- **Test Analytics**: Detailed test metrics
-
 ## 🔧 Continuous Integration
 
 ### GitHub Actions Testing
@@ -342,5 +320,4 @@ uv run pytest tests/test_analyzer.py::test_analyzer_pipeline
 
 - [Setup Guide](Setup-Guide) - Development environment
 - [CI/CD Pipeline](CI-CD-Pipeline) - Automated testing
-- [TestSprite Integration](TestSprite-Integration) - Advanced testing
 - [Home](Home) - Project overview

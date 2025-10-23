@@ -15,7 +15,6 @@ Welcome to the DJ Shorts Analyzer documentation wiki! This wiki contains compreh
 - **[Testing Guide](Testing-Guide)** - Running tests and quality assurance
 
 ### 🔧 Development
-- **[TestSprite Integration](TestSprite-Integration)** - Advanced testing and reporting
 - **[Epic Reports](Epic-Reports)** - Development progress and completion reports
 
 ## 🎯 Quick Links
@@ -37,8 +36,8 @@ Welcome to the DJ Shorts Analyzer documentation wiki! This wiki contains compreh
 
 ## 📊 Project Status
 
-- **Current Version**: v0.4.0
-- **Epic Coverage**: A, B, C, D, E1, E2, E3, F, G1, H1, H2, H3
+- **Current Version**: v0.4.1
+- **Epic Coverage**: A, B, C, D, E1, E2, E3, F, G1, H1, H2, H3, H4
 - **Test Coverage**: Comprehensive unit, integration, and performance tests
 - **Production Ready**: ✅ Yes
 

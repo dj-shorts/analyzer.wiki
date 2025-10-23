@@ -11,7 +11,6 @@ This directory contains prepared Wiki pages for the DJ Shorts Analyzer project.
 - **Manual-Download-Migration.md** - Video download workflow
 - **CI-CD-Pipeline.md** - Development workflow documentation
 - **Testing-Guide.md** - Test suite information
-- **TestSprite-Integration.md** - Advanced testing platform
 - **Epic-Reports.md** - Development progress reports
 
 ## 🚀 How to Upload to GitHub Wiki
@@ -31,8 +30,7 @@ This directory contains prepared Wiki pages for the DJ Shorts Analyzer project.
    5. Manual-Download-Migration.md
    6. CI-CD-Pipeline.md
    7. Testing-Guide.md
-   8. TestSprite-Integration.md
-   9. Epic-Reports.md
+   8. Epic-Reports.md
    ```
 
 3. **For Each Page**:
@@ -77,9 +75,6 @@ Development workflow documentation including GitHub Actions and quality gates.
 ### Testing-Guide.md
 Test suite information including unit tests, integration tests, and performance testing.
 
-### TestSprite-Integration.md
-Advanced testing platform integration for enhanced test reporting and analytics.
-
 ### Epic-Reports.md
 Development progress reports and epic completion status.
 
@@ -114,4 +109,4 @@ Once uploaded, the GitHub Wiki will provide:
 
 **Status**: Ready for upload ✅  
 **Generated**: October 24, 2025  
-**Total Pages**: 9
+**Total Pages**: 8
